@@ -1,0 +1,17 @@
+Metadata-Version: 2.1
+Name: UMT-DM
+Version: 0.0.0
+Summary: Package used for the development of the IDAS via Machine Learning
+Author: IDAS Team
+Keywords: AI,ML,UMT-DM
+Classifier: Intended Audience :: Developers
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Topic :: Scientific/Engineering
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Classifier: Topic :: Software Development
+Classifier: Topic :: Software Development :: Libraries
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Classifier: Typing :: Typed
+Requires-Python: <3.11,>=3.10
+Description-Content-Type: text/markdown
+Provides-Extra: dev
